@@ -5,7 +5,7 @@
 -->
 
 ## 🎓 About Me
-* Student in Marine Geology.
+* Marine Geology, Exploration Geophysics.
 * Being nutrient feeding the sprawling metropolis.
 * Passionate about developing tools for Earth Sciences, with a focus on marine geology and future interests in sedimentology, structural geology, and resource exploration.
 
